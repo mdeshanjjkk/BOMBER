@@ -14,7 +14,7 @@ apt update -y
 apt upgrade -y
 apt install git -y
 apt install python -y
-git clone https://github.com/mdeshanjjkk/Eshan-Bobmer.git
+git clone https://github.com/mdeshanjjkk/BOMBER.git
 cd BOMBER
 chmod +x *
 pip install -r bomb.txt
